@@ -95,7 +95,7 @@ export default function App() {
   const nextArvostelu = () => setArvostelu(i => (i + 1) % ARVOSTELUT.length)
 
   return (
-    <div className="max-w-7xl mx-auto px-4" style={{ fontFamily: 'var(--font-sans)', background: 'var(--color-bg)', color: 'var(--color-ink)' }}>
+    <div className="max-w-7xl mx-auto" style={{ fontFamily: 'var(--font-sans)', background: 'var(--color-bg)', color: 'var(--color-ink)' }}>
 
       {/* ── HEADER ── */}
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
@@ -177,7 +177,8 @@ export default function App() {
           <motion.h1
             initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.9 }}
-            style={{ fontFamily: 'var(--font-serif)' }}
+            /*</div>style={{ fontFamily: 'var(--font-serif)' }}*/
+            style={{ fontFamily: 'var(--font-serif)', textShadow: '0 2px 12px rgba(0,0,0,0.7)' }}
             className="text-white text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6">
             Ainutlaatuinen majoitus Oulussa.
           </motion.h1>
