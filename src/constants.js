@@ -35,8 +35,13 @@ export const GALLERIA = [
   '/images/activities/IMGP2591.jpg',
   '/images/activities/IMGP2602.jpg',
   '/images/activities/IMGP2604.jpg',
-  '/images/guestbook/kuva1.jpg',
-  '/images/guestbook/kuva2.jpg',
+]
+
+export const VIERASKIRJA = [
+  { src: '/images/guestbook/kuva1.jpg', alt: 'Vieraskirja – kuva 1' },
+  { src: '/images/guestbook/kuva2.jpg', alt: 'Vieraskirja – kuva 2' },
+  { src: '/images/guestbook/kuva3.jpg', alt: 'Vieraskirja – kuva 3' },
+  { src: '/images/guestbook/kuva4.jpg', alt: 'Vieraskirja – kuva 4' },
 ]
 
 export const ARVOSTELUT = [

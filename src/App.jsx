@@ -6,6 +6,7 @@ import TietoaMeista from './components/TietoaMeista'
 import Palvelut from './components/Palvelut'
 import Galleria from './components/Galleria'
 import Arvostelut from './components/Arvostelut'
+import Vieraskirja from './components/Vieraskirja'
 import Yhteystiedot from './components/Yhteystiedot'
 import Footer from './components/Footer'
 
@@ -29,6 +30,7 @@ export default function App() {
         <Palvelut />
         <Galleria />
         <Arvostelut />
+        <Vieraskirja />
         <Yhteystiedot />
       </main>
       <Footer />
