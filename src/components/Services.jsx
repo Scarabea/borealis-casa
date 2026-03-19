@@ -1,7 +1,7 @@
 import Reveal from './Reveal'
-import { PALVELUT } from '../constants'
+import { SERVICES } from '../constants'
 
-export default function Palvelut() {
+export default function Services() {
   return (
     <section id="palvelut" className="py-20 lg:py-28 bg-[var(--color-warm)]">
       <div className="mx-auto max-w-6xl px-5 lg:px-10">
@@ -16,7 +16,7 @@ export default function Palvelut() {
         </Reveal>
 
         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
-          {PALVELUT.map((p, i) => (
+          {SERVICES.map((p, i) => (
             <Reveal key={p.title} delay={i * 0.1}>
               <article className="bg-white rounded-sm shadow-sm overflow-hidden
                                   hover:shadow-md transition-shadow duration-300 flex flex-col h-full">

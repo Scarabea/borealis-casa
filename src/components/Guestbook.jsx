@@ -3,24 +3,24 @@ import { motion as Motion, AnimatePresence } from 'framer-motion'
 const MotionImg = Motion.img
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import Reveal from './Reveal'
-import { VIERASKIRJA } from '../constants'
+import { GUESTBOOK } from '../constants'
 
 const AUTO_INTERVAL = 4500
 
-export default function Vieraskirja() {
+export default function Guestbook() {
   const [current, setCurrent] = useState(0)
   const [paused, setPaused] = useState(false)
   const [direction, setDirection] = useState(1)
 
   const go = useCallback((next) => {
-    const target = (next + VIERASKIRJA.length) % VIERASKIRJA.length
-    setDirection(target > current || (current === VIERASKIRJA.length - 1 && target === 0) ? 1 : -1)
+    const target = (next + GUESTBOOK.length) % GUESTBOOK.length
+    setDirection(target > current || (current === GUESTBOOK.length - 1 && target === 0) ? 1 : -1)
     setCurrent(target)
   }, [current])
 
   const prev = useCallback(() => {
     setDirection(-1)
-    setCurrent(i => (i - 1 + VIERASKIRJA.length) % VIERASKIRJA.length)
+    setCurrent(i => (i - 1 + GUESTBOOK.length) % GUESTBOOK.length)
   }, [])
 
   const next = useCallback(() => {
@@ -32,7 +32,7 @@ export default function Vieraskirja() {
     if (paused) return
     const id = setInterval(() => {
       setDirection(1)
-      setCurrent(i => (i + 1) % VIERASKIRJA.length)
+      setCurrent(i => (i + 1) % GUESTBOOK.length)
     }, AUTO_INTERVAL)
     return () => clearInterval(id)
   }, [paused])
@@ -73,8 +73,8 @@ export default function Vieraskirja() {
                   animate="center"
                   exit="exit"
                   transition={{ duration: 0.45, ease: [0.25, 0.46, 0.45, 0.94] }}
-                  src={VIERASKIRJA[current].src}
-                  alt={VIERASKIRJA[current].alt}
+                  src={GUESTBOOK[current].src}
+                  alt={GUESTBOOK[current].alt}
                   className="absolute inset-0 w-full h-full object-cover"
                 />
               </AnimatePresence>
@@ -84,7 +84,7 @@ export default function Vieraskirja() {
 
               {/* Counter */}
               <span className="absolute bottom-4 right-4 text-white/70 text-xs tabular-nums select-none">
-                {current + 1} / {VIERASKIRJA.length}
+                {current + 1} / {GUESTBOOK.length}
               </span>
             </div>
 
@@ -109,7 +109,7 @@ export default function Vieraskirja() {
 
           {/* Dot indicators */}
           <div className="flex justify-center gap-2 mt-5">
-            {VIERASKIRJA.map((_, i) => (
+            {GUESTBOOK.map((_, i) => (
               <button
                 key={i}
                 aria-label={`Kuva ${i + 1}`}

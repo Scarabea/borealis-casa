@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Highlights from './components/Highlights'
-import TietoaMeista from './components/TietoaMeista'
-import Palvelut from './components/Palvelut'
+import AboutUs from './components/AboutUs'
+import Services from './components/Services'
 import Galleria from './components/Galleria'
-import Arvostelut from './components/Arvostelut'
-import Vieraskirja from './components/Vieraskirja'
-import Yhteystiedot from './components/Yhteystiedot'
+import Reviews from './components/Reviews'
+import Guestbook from './components/Guestbook'
+import Contacts from './components/Contacts'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -26,12 +26,12 @@ export default function App() {
       <Hero />
       <Highlights />
       <main>
-        <TietoaMeista />
-        <Palvelut />
+        <AboutUs />
+        <Services />
         <Galleria />
-        <Arvostelut />
-        <Vieraskirja />
-        <Yhteystiedot />
+        <Reviews />
+        <Guestbook />
+        <Contacts />
       </main>
       <Footer />
     </div>

@@ -1,6 +1,6 @@
 import Reveal from './Reveal'
 
-export default function TietoaMeista() {
+export default function AboutUs() {
   return (
     <section id="tietoa" className="py-20 lg:py-28">
       <div className="mx-auto max-w-6xl px-5 lg:px-10">

@@ -1,7 +1,7 @@
 import { Phone, Mail, MapPin } from 'lucide-react'
 import Reveal from './Reveal'
 
-export default function Yhteystiedot() {
+export default function Contacts() {
   return (
     <section id="yhteystiedot" className="py-20 lg:py-28">
       <div className="mx-auto max-w-6xl px-5 lg:px-10">

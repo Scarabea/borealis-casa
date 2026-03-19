@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 import Reveal from './Reveal'
-import { GALLERIA } from '../constants'
+import { GALLERY } from '../constants'
 
 export default function Galleria() {
   const [lightbox, setLightbox] = useState(null)
@@ -22,7 +22,7 @@ export default function Galleria() {
           </Reveal>
           <Reveal>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-              {GALLERIA.map((src, i) => (
+              {GALLERY.map((src, i) => (
                 <button key={src} onClick={() => setLightbox(i)}
                   className="overflow-hidden rounded-sm aspect-square focus:outline-none
                              focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]">
@@ -48,23 +48,23 @@ export default function Galleria() {
               <X size={28} />
             </button>
             <button aria-label="Edellinen kuva"
-              onClick={e => { e.stopPropagation(); setLightbox(i => (i - 1 + GALLERIA.length) % GALLERIA.length) }}
+              onClick={e => { e.stopPropagation(); setLightbox(i => (i - 1 + GALLERY.length) % GALLERY.length) }}
               className="absolute left-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white p-2">
               <ChevronLeft size={32} />
             </button>
             <motion.img key={lightbox}
               initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }}
               transition={{ duration: 0.25 }}
-              src={GALLERIA[lightbox]} alt={`Galleriakuva ${lightbox + 1}`}
+              src={GALLERY[lightbox]} alt={`Gallery image ${lightbox + 1}`}
               className="max-h-[85vh] max-w-full rounded-sm shadow-2xl object-contain"
               onClick={e => e.stopPropagation()} />
             <button aria-label="Seuraava kuva"
-              onClick={e => { e.stopPropagation(); setLightbox(i => (i + 1) % GALLERIA.length) }}
+              onClick={e => { e.stopPropagation(); setLightbox(i => (i + 1) % GALLERY.length) }}
               className="absolute right-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white p-2">
               <ChevronRight size={32} />
             </button>
             <span className="absolute bottom-5 left-1/2 -translate-x-1/2 text-white/50 text-sm">
-              {lightbox + 1} / {GALLERIA.length}
+              {lightbox + 1} / {GALLERY.length}
             </span>
           </motion.div>
         )}
